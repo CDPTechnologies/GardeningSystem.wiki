@@ -23,6 +23,7 @@
 ***Connect SIG to A0 on your ADC***  
 ![](http://i.imgur.com/Rn0VwYR.jpg)
 ***Connect your VCC and GND to your raspberry pi pins***  
+![](http://i.imgur.com/fU9AcED.jpg)  
 
 ### Solenoid  
 ***Connect solenoid to mosfet output***  
