@@ -10,3 +10,7 @@
 ***Solder the pins to your ADC***
 
 
+###Moisture sensor
+***Connect SIG to A0 on your ADC***
+
+
