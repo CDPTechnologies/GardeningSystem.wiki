@@ -9,8 +9,8 @@ You can switch out components if needed. The system will work fine if it's corre
 
 ## Additional Info  
 adc1115 is the library for the analog digital converter.  
-GardenSystem is the main application for the system.
-GardenControl is the main library for
+GardenSystem is the main application for the system.  
+GardenControl is the main library for Garden Control.
 
 System offers template humidities for 
 * Citrus Tree
