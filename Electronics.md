@@ -30,5 +30,6 @@
 ![](http://i.imgur.com/oZCGO76.jpg)  
 *Solder the wiring to the solenoid*
 
-
+### Additional notes
+*If you're done assembling and testing you should remove the breadboard and solder everything together*
 
