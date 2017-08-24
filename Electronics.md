@@ -27,6 +27,8 @@
 [img]  
 
 ### Solenoid
+***Connect solenoid to mosfet output**  
+[img]  
 
 
 
