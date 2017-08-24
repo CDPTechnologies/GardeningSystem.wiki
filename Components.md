@@ -13,3 +13,4 @@
 ## Additional Components
 * soldering iron
 * Wiring
+* Breadboard for testing
