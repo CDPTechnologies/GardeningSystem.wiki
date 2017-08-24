@@ -28,7 +28,7 @@
 ### Solenoid  
 ***Connect solenoid to mosfet output***  
 ![](http://i.imgur.com/oZCGO76.jpg)  
-
+*Solder the wiring to the solenoid*
 
 
 
