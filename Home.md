@@ -1,4 +1,4 @@
-![](http://i.imgur.com/Ni6juSo.png)
+![CDP Studio logo](http://cdpstudio.com/Userfiles/Upload/images/logo.png)
 Welcome to the GardenSystem wiki!
 
 ## Introduction  
