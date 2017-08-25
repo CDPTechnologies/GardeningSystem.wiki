@@ -1,3 +1,4 @@
+![](http://i.imgur.com/Ni6juSo.png)
 Welcome to the GardenSystem wiki!
 
 ## Introduction  
