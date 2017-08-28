@@ -4,7 +4,7 @@ Welcome to the GardenSystem wiki!
 ## Introduction  
 The object of this project is to create an easy solution for watering plants at a set temperature when the moisture humidity drops lower than the set humidity.  
   
-This project uses [CDP Studio](http://cdpstudio.com/) in conjunction with CDP Framework to easily solve this problem. Check the [components](https://github.com/CDPTechnologies/CoolerBox/wiki/Components) page for the components suggested in this project.   
+This project uses [CDP Studio](http://cdpstudio.com/) in conjunction with CDP Framework to easily solve this problem. Check the [components](https://github.com/CDPTechnologies/GardeningSystem/wiki/Components) page for the components suggested in this project.   
   
 You can switch out components if needed. The system will work fine if it's correctly connected and acknowledges electrical limitations for certain components.
 
