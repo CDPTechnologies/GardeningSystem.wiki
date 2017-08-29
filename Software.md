@@ -24,14 +24,14 @@
 ***Find the IP of the Raspberry Pi.***  
 *If you don't know the IP of your Raspberry Pi.*  
 *Use network scanner to determine the IP or refer to the other*
-[Guide](https://github.com/CDPTechnologies/WeatherStation/wiki/Raspberry-PI-setup#network-configuration)  
+[Guide](https://github.com/CDPTechnologies/WeatherStation/wiki/Software#network-configuration)  
 *Find the RPI and enter the default passwords.*  
 `user:pi
 password:raspberry`  
 ![](http://i.imgur.com/kRy6K7A.png) 
 Select the device for System which is the RPI that controls the system.  
 Make sure to select toolkit as raspbian Jessie.  
-If you don't have the kit refer [here](https://github.com/CDPTechnologies/WeatherStation/wiki/WeatherStation-setup#kit)  
+If you don't have the kit refer [here](https://github.com/CDPTechnologies/WeatherStation/wiki/Software#kit)  
 ![](http://i.imgur.com/A08AW0P.png)
 
 # Running
