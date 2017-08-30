@@ -34,6 +34,13 @@ Make sure to select toolkit as raspbian Jessie.
 If you don't have the kit refer [here](https://github.com/CDPTechnologies/WeatherStation/wiki/Software#kit)  
 ![](http://i.imgur.com/A08AW0P.png)
 
+# Software Configuration  
+
+Before Running it make sure you have set the correct i2c-device adapter.   
+You can see how do check the i2c devices on your Raspberry Pi [here](https://github.com/CDPTechnologies/WeatherStation/wiki/Software#i2c)  
+
+If its not `i2c-1` then go under System and reader and check properties for adapter field and change the value to /dev/i2c-your_device.
+
 # Running
 To initiate the software. Right click GardenSystem and run.
 If everything is correctly done. Should start building and deploying the software to the Raspberry Pi.
